@@ -9,15 +9,30 @@
 ## Overview:
 The initial phase of the project is focused on the collection of “Twitter” data. More than 100,000 tweets have been collected. The hashtags and URLs used in these tweets have been filtered through extraction using appropriate code. Along with the extraction, word count is performed identifying the number of times each of the hashtags and URLs are used within the tweets, highlighting the most and least popular data items. This creates a foundation for the data analysis to be done from the information collected and filtered. 
 
+## Tools Used:
+Team members had Mac as well as Windows based machines to work off of. Virtual machine was used for Windows based machine, which it was not a need for Mac device. Language used for coding was "Python". Apache Hadoop was primarily used for data extraction and filtering of hashtags and URLs. Along with this, Apache Spark was also used when performing word count operation of the data gathered.
+
+## Key Components:
+* Number of tweets used (extracted)
+  * 100,001
+* Keywords used
+  * trump
+  * election 2019
+  * mexico wall
+  * immigration
+  * h1b
+  * obama
+  * president
+  * namo
+  * america
+  * great
+
 ## Tasks Accomplished:
 As a result of the completion of phase 1, we as a team accomplished the following tasks.
 * Generated API keys and tokens for twitter application to ensure access to tweets is possible for data extraction
 * Collected more than 100,000 tweets
 * Filtered the hashtags and URLs present within the tweets collected
 * Completed work count on the data extracted to identify the frequency of the occurrence of each individual data element
-
-## Tools Used:
-Team members had Mac as well as Windows based machines to work off of. Virtual machine was used for Windows based machine, which it was not a need for Mac device. Language used for coding was "Python". Apache Hadoop was primarily used for data extraction and filtering of hashtags and URLs. Along with this, Apache Spark was also used when performing word count operation of the data gathered.
 
 ## Log Files - Data Collection:
 ### Hashtags Extracted:
