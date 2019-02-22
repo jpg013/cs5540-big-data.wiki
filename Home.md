@@ -25,10 +25,11 @@ The work done in phase 1 helped us learn and understand the following processes.
 
 Hashtag Logs:
 
+need to add links to log files
 
 URL Logs:
 
-
+need to add links to log files
 
 ## Code Snippets:
 
@@ -54,11 +55,11 @@ This code works mainly towards extracting the tweets using the keywords used and
 
 ## Data Collection:
 
-Hashtags Extracted:
+### Hashtags Extracted:
 
 ![Hashtags collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Hashtag_Logs.png)
 
-URLs Extracted:
+### URLs Extracted:
 
 ![URLs collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/URL_Logs.png)
 
