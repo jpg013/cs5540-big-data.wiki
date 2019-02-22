@@ -26,6 +26,7 @@ Team members had Mac as well as Windows based machines to work off of. Virtual m
   * namo
   * america
   * great
+  * India
 
 ## Tasks Accomplished:
 As a result of the completion of phase 1, we as a team accomplished the following tasks.
