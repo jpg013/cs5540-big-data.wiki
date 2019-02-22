@@ -32,8 +32,34 @@ URL Logs:
 
 ## Code Snippets:
 
+### twitter_stream_api.py:
 
-## Output:
+This part of the code enables the system to access the twitter API keys and tokens generated used to extract the tweets working along with tweet.py code.
 
+![Twitter Stream API code part 1](https://github.com/jpg013/cs5540-big-data/blob/master/Images/TwitterStreamAPI_py1.JPG)
+
+![Twitter Stream API code part 2](https://github.com/jpg013/cs5540-big-data/blob/master/Images/TwitterStreamAPI_py2.JPG)
+
+### tweet.py:
+
+This is the main part of the code that enables the user to obtain the information required from twitter by using the API keys and tokens used to extract the required information.
+
+![Tweet code](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Tweet_py.png)
+
+### stream.py:
+
+This code works mainly towards extracting the tweets using the keywords and the amount of data to be extracted. This also filters out the hashtags and URLs (required parameters or features) per the use case requirements.
+
+![Stream code](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Stream_py.png)
+
+## Data Collection:
+
+Hashtags Extracted:
+
+![Hashtags collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Hashtag_Logs.png)
+
+URLs Extracted:
+
+![URLs collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/URL_Logs.png)
 
 ## References:
