@@ -3,7 +3,7 @@
 ### Team Members:
 * Justin Graber
 * Poonam Kankariya
-* Vidhyullatha Kaza
+* Vidyullatha Kaza
 
 ## PROJECT PHASE 1
 ## Overview:
@@ -11,6 +11,7 @@ The initial phase of the project is focused on the collection of “Twitter” d
 
 ## Tasks Accomplished:
 As a result of the completion of phase 1, we as a team accomplished the following tasks.
+* Before collection of tweets, it is mandatory to create a twitter account. Using this account we can create 4 keys - **Consumer Key, Consumer Secret Key, Access Token Key & Access Token Secret Key.** 
 * Collected more than 100,000 tweets
 * Filtered the hashtags and URLs present within the tweets collected
 * Completed work count on the data extracted to identify the frequency of the occurrence of each individual data element
