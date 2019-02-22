@@ -9,6 +9,14 @@
 ## Overview:
 The initial phase of the project is focused on the collection of “Twitter” data. More than 100,000 tweets have been collected. The hashtags and URLs used in these tweets have been filtered through extraction using appropriate code. Along with the extraction, word count is performed identifying the number of times each of the hashtags and URLs are used within the tweets, highlighting the most and least popular data items. This creates a foundation for the data analysis to be done from the information collected and filtered. 
 
+## System Configuration:
+Operating System: **Ubuntu 18.04.1 LTS**
+
+Tools Used: **Hadoop 3.0.1**
+
+Scripting Language: **Python 3**
+
+
 ## Tasks Accomplished:
 As a result of the completion of phase 1, we as a team accomplished the following tasks.
 * Before collection of tweets, it is mandatory to create a twitter account. Using this account we can create 4 keys - **Consumer Key, Consumer Secret Key, Access Token Key & Access Token Secret Key.** 
