@@ -21,15 +21,32 @@ The work done in phase 1 helped us learn and understand the following processes.
 * Screening of large amounts of data to extract feature specific information per business requirements
 * Identification of frequency of the occurrence of data enabling the understanding of the content's popularity 
 
-## Log Files:
+## Log Files - Data Collection:
+### Hashtags Extracted:
 
-Hashtag Logs:
+[Hashtags collected from tweets' log file](https://github.com/jpg013/cs5540-big-data/blob/master/hashtag.log)
 
-need to add links to log files
+![Hashtags collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Hashtag_Logs.png)
 
-URL Logs:
+### URLs Extracted:
 
-need to add links to log files
+[URLs collected from tweets' log file](https://github.com/jpg013/cs5540-big-data/blob/master/url.log)
+
+![URLs collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/URL_Logs.png)
+
+## Word Count Information:
+
+### Apache Hadoop:
+
+Add log file for word count
+
+Screen shot for word count using hadoop
+
+### Apache Spark:
+
+Add log file for word count
+
+Screen shot for word count using spark
 
 ## Code Snippets:
 
@@ -52,15 +69,5 @@ This part of the code enables the user to parse the information required from tw
 This code works mainly towards extracting the tweets using the keywords used and the amount of data identified to be extracted. This also filters out the hashtags and URLs (required parameters or features) per the use case requirements.
 
 ![Stream code](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Stream_py.png)
-
-## Data Collection:
-
-### Hashtags Extracted:
-
-![Hashtags collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Hashtag_Logs.png)
-
-### URLs Extracted:
-
-![URLs collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/URL_Logs.png)
 
 ## References:
