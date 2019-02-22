@@ -9,26 +9,15 @@
 ## Overview:
 The initial phase of the project is focused on the collection of “Twitter” data. More than 100,000 tweets have been collected. The hashtags and URLs used in these tweets have been filtered through extraction using appropriate code. Along with the extraction, word count is performed identifying the number of times each of the hashtags and URLs are used within the tweets, highlighting the most and least popular data items. This creates a foundation for the data analysis to be done from the information collected and filtered. 
 
-## System Configuration:
-Operating System: **Ubuntu 18.04.1 LTS**
-
-Tools Used: **Hadoop 3.0.1**
-
-Scripting Language: **Python 3**
-
-
 ## Tasks Accomplished:
 As a result of the completion of phase 1, we as a team accomplished the following tasks.
-* Before collection of tweets, it is mandatory to create a twitter account. Using this account we can create 4 keys - **Consumer Key, Consumer Secret Key, Access Token Key & Access Token Secret Key.** 
+* Generated API keys and tokens for twitter application to ensure access to tweets is possible for data extraction
 * Collected more than 100,000 tweets
 * Filtered the hashtags and URLs present within the tweets collected
 * Completed work count on the data extracted to identify the frequency of the occurrence of each individual data element
 
-## Learning Outcome:
-The work done in phase 1 helped us learn and understand the following processes.
-* Collection of large amounts of data
-* Screening of large amounts of data to extract feature specific information per business requirements
-* Identification of frequency of the occurrence of data enabling the understanding of the content's popularity 
+## Tools Used:
+Team members had Mac as well as Windows based machines to work off of. Virtual machine was used for Windows based machine, which it was not a need for Mac device. Language used for coding was "Python". Apache Hadoop was primarily used for data extraction and filtering of hashtags and URLs. Along with this, Apache Spark was also used when performing word count operation of the data gathered.
 
 ## Log Files - Data Collection:
 ### Hashtags Extracted:
@@ -47,15 +36,15 @@ The work done in phase 1 helped us learn and understand the following processes.
 
 ### Apache Hadoop:
 
-Add log file for word count
+[Apache Hadoop based log file for word count (map reduce)](https://github.com/jpg013/cs5540-big-data/blob/master/hadoop_word_count.log)
 
-Screen shot for word count using hadoop
+![Word count of data collected using Apache Hadooop](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Hadoop_Word_Count.JPG)
 
 ### Apache Spark:
 
-Add log file for word count
+[Apache Spark based log file for word count](https://github.com/jpg013/cs5540-big-data/blob/master/spark_word_count.log)
 
-Screen shot for word count using spark
+![Word count of data collected using Apache Spark](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Spark_Word_Count.JPG)
 
 ## Code Snippets:
 
@@ -79,4 +68,16 @@ This code works mainly towards extracting the tweets using the keywords used and
 
 ![Stream code](https://github.com/jpg013/cs5540-big-data/blob/master/Images/Stream_py.png)
 
+## Learning Outcome:
+The work done in phase 1 helped us learn and understand the following processes.
+* Key initial component of data extract from any application requires generation of appropriate API keys to enable access to the information desired
+* Collection of large amounts of data
+* Screening of large amounts of data to extract feature specific information per business requirements
+* Identification of frequency of the occurrence of data enabling the understanding of the content's popularity 
+
 ## References:
+Below are some of the references used for installation of appropriate software/tools and other tasks as required.
+* https://maxivak.com/setting-up-and-using-git-on-windows-and-ubuntu/#codesyntax_7
+* https://blog.usejournal.com/hadoop-3-0-installation-on-ubuntu-18-04-step-by-step-pseudo-distributed-mode-2808f6b8e71f
+* https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04
+* https://github.com/jasonwilson88/BDProject
