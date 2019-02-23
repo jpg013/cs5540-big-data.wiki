@@ -48,7 +48,7 @@ As a result of the completion of phase 1, we as a team accomplished the followin
 
 ![URLs collected](https://github.com/jpg013/cs5540-big-data/blob/master/Images/URL_Logs.png)
 
-## Word Count Information:
+## Output - Word Count Information:
 
 ### Apache Hadoop:
 
